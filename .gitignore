@@ -1,0 +1,23 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Training outputs
+runs/
+
+# Dataset files (avoid uploading large or private images)
+dataset/
+
+# Custom trained weights
+models/*.pt
+models/*.onnx
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
